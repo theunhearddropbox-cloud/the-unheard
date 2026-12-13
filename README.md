@@ -1,3 +1,24 @@
+# The Unheard · White Paper 02
+
+## Structural Observability: Realizability, Arithmetic Constraints and Finite Consistency in Graph Algebras
+
+Version 1.1 · 12 December 2026 · Research preprint
+
+[Manuscript (PDF)](The_Unheard_White_Paper_02_v1.1.pdf) · [Complete research archive (ZIP)](The-Unheard-02-v1.1.zip) · [SHA-256 checksums](SHA256SUMS.txt) · [Project website](https://theunhearddropbox-cloud.github.io/the-unheard/)
+
+The second research paper from The Unheard investigates the realizability of signed differences in multiplication-nullity distributions associated with finite graphs. It develops constructive arithmetic criteria, examines consistency across finite fields and establishes limits on simultaneous structural realization.
+
+The manuscript, analytical derivations, computational source code, construction certificates and independent computational verification records are available for examination and reproduction.
+
+This is human-directed, AI-assisted mathematical research. No claim of priority or external peer review is made.
+
+Primary · math.CO — Combinatorics  
+Secondary · math.RA — Rings and Algebras
+
+Contact · [theunhearddropbox@gmail.com](mailto:theunhearddropbox@gmail.com)
+
+---
+
 # The Unheard · White Paper 01
 
 ## A sharp threshold for structural recovery from clique intersections
