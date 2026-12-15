@@ -1,3 +1,19 @@
+# The Unheard · White Paper 04
+
+## What endpoint observations fix, and what they leave free
+
+15 December 2026 · Research preprint
+
+[Manuscript (PDF)](WP04_final.pdf) · [Read online](https://theunhearddropbox-cloud.github.io/the-unheard/WP04.html) · [Reproduction supplement (ZIP)](https://github.com/theunhearddropbox-cloud/the-unheard/releases/download/wp04/WP04_release_supplement.zip) · [Project website](https://theunhearddropbox-cloud.github.io/the-unheard/#wp04)
+
+Which graph counts are fixed by the degrees at the ends of a walk? White Paper 04 studies when an observation in the middle can distinguish graphs with identical endpoint counts. The supplement includes proofs, source code and a census through ten vertices.
+
+Extract the ZIP and run `node reproduce-all.cjs` inside `WP04_release_supplement`. The manifest SHA-256 printed in §14 is `6152105c894ff901fb357c606818f9d3da01b571b247d9a7d4aa87fabd41cbdf`.
+
+Human-directed, AI-assisted research. No external peer review.
+
+---
+
 # The Unheard · White Paper 03
 
 ## What a graph-algebra measurement can and cannot know
