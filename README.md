@@ -1,3 +1,17 @@
+# The Unheard · White Paper 03
+
+## What a graph-algebra measurement can and cannot know
+
+14 December 2026 · Version 1.1, revision 2 · Research preprint
+
+[Manuscript (PDF)](The_Unheard_White_Paper_03_v1.1-rev2.pdf) · [Complete research archive (ZIP)](The-Unheard-03-v1.1-rev2.zip) · [SHA-256 checksums](SHA256SUMS-WP03.txt) · [Project website](https://theunhearddropbox-cloud.github.io/the-unheard/#wp03)
+
+How much can we learn about a graph from multiplication in its algebra? White Paper 03 identifies exactly which graph homomorphism counts follow from two measurements. It also constructs a separate, fixed family of patterns for which no algorithm can decide every question of this kind.
+
+Human-directed, AI-assisted mathematical research. No claim of priority or external peer review is made.
+
+---
+
 # The Unheard · White Paper 02
 
 ## Structural Observability: Realizability, Arithmetic Constraints and Finite Consistency in Graph Algebras
